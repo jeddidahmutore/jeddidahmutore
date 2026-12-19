@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7C4A,100:0A2540&height=190&section=header&text=Jeddidah%20Mutore%20Jephtah&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Data%20%E2%80%A2%20AI%20%E2%80%A2%20Secure%20Systems&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7C4A,100:0A2540&height=190&section=header&text=Jeddidah%20Jephtah%20Mutore&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Data%20%E2%80%A2%20AI%20%E2%80%A2%20Secure%20Systems&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
 <p align="center">
@@ -38,7 +38,11 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/jephtahmutore/Updated-mobile-app-for-ZMIS-using-machine-learning-techniques">⛏️ ZMIS</a></h3>
 <b>Zambia Mining Intelligence System.</b> Final year project: Flutter app and Flask API for mining regulators, with revenue forecasting and VAT refund fraud detection.<br/><br/>
-<a href="https://github.com/jephtahmutore/Updated-mobile-app-for-ZMIS-using-machine-learning-techniques"><img src="https://github.com/jephtahmutore/Updated-mobile-app-for-ZMIS-using-machine-learning-techniques/raw/main/backend/predictive_analytics/ZRA%20Tax%20Refund%20NEW/static/images/model_comparison.png" width="100%"/></a><br/>
+<p align="center">
+<img src="https://github.com/jephtahmutore/Updated-mobile-app-for-ZMIS-using-machine-learning-techniques/raw/main/docs/screenshots/03_admin_dashboard.png" width="31%"/>
+<img src="https://github.com/jephtahmutore/Updated-mobile-app-for-ZMIS-using-machine-learning-techniques/raw/main/docs/screenshots/16_forecast_result.png" width="31%"/>
+<img src="https://github.com/jephtahmutore/Updated-mobile-app-for-ZMIS-using-machine-learning-techniques/raw/main/docs/screenshots/18_analytics_revenue.png" width="31%"/>
+</p>
 <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Flask-000?logo=flask"/> <img src="https://img.shields.io/badge/PostGIS-4169E1?logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/XGBoost-F7931E?logo=scikitlearn&logoColor=white"/>
 </td>
 <td width="50%" valign="top">
