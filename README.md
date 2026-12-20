@@ -92,6 +92,20 @@
 <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Cybersecurity-B22222"/>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/jephtahmutore/ecopay">💚 EcoPay</a></h3>
+<b>Cross border remittances.</b> Send US dollars home to EcoCash or banks with live rate quotes, a Mukando savings club, bills, scheduled sends and sending limits by verification level.<br/><br/>
+<p align="center">
+<img src="https://github.com/jephtahmutore/ecopay/raw/main/docs/screenshots/03_home.png" width="31%"/>
+<img src="https://github.com/jephtahmutore/ecopay/raw/main/docs/screenshots/05_quote_to_south_africa.png" width="31%"/>
+<img src="https://github.com/jephtahmutore/ecopay/raw/main/docs/screenshots/11_mukando_savings_club.png" width="31%"/>
+</p>
+<img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Provider-8A2BE2"/> <img src="https://img.shields.io/badge/47_tests-0E7C4A"/>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## 📊 GitHub activity
